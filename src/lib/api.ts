@@ -17,20 +17,20 @@ export function removeAuthToken() {
   if (typeof window !== 'undefined') {
     localStorage.removeItem('admin_token');
   }
+}
 
-  export interface KnowledgeItem {
-    id: number;
-    content: string;
-    metadata: {
-      category: string;
-      heading: string;
-      title?: string;
-      source?: string;
-      embeddingModel?: string;
-      embeddingDimension?: number;
-    };
-    created_at?: string;
-  }
+export interface KnowledgeItem {
+  id: number;
+  content: string;
+  metadata: {
+    category: string;
+    heading: string;
+    title?: string;
+    source?: string;
+    embeddingModel?: string;
+    embeddingDimension?: number;
+  };
+  created_at?: string;
 }
 
 async function request<T>(
